@@ -9,7 +9,7 @@ is rebindable in the mod's settings. The game compiles the scripts as it loads t
 Use **Mods > Add mods > Add a file** in Longshot Launcher and select
 `F4CheatMenu-1.1.0.lsmod`. Enable the mod and review its game permissions.
 The new storage permission keeps this mod's checkpoints and location bookmarks.
-Install one copy of `aaron/f4-cheat-menu`; replace the older version when asked.
+Install one copy of `duckyrucle/f4-cheat-menu`; replace the older version when asked.
 
 The source folder can also be imported using **Add a folder**. No standalone
 cheat executable or native game rebuild is required.
