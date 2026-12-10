@@ -1,7 +1,7 @@
 #:schema https://longshot.magicbean.dev/schemas/mod.schema.json
 id = "Duckyrucle/f4-cheat-menu"
 name = "F4 Cheat Menu"
-version = "1.1.0"
+version = "1.1.1"
 description = "F4 cheat menu with an item catalog, combat and economy rules, searchable travel, undo, rewind and resource checkpoints."
 author = "Duckyrucle"
 license = "GPL-3.0-or-later"
