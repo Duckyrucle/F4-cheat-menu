@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- Corrected the mod ID owner and author to Duckyrucle for Longshot index submission.
+- No gameplay code changes; the existing 1.1.0 verification still describes the code release.
+
 ## 1.1.0
 
 - Added 69 confirmed-name item grants with category selection and Cancel-first confirmation.
