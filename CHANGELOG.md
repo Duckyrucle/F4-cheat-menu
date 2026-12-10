@@ -2,7 +2,7 @@
 
 ## 1.1.1
 
-- Corrected the mod ID owner and author to Duckyrucle for Longshot index submission.
+- Corrected the mod ID owner and author to duckyrucle for Longshot index submission.
 - No gameplay code changes; the existing 1.1.0 verification still describes the code release.
 
 ## 1.1.0
