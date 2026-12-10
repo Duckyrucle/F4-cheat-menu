@@ -131,7 +131,7 @@ export default {
     assert.ok(!game.claims["items.prices"]);
     if (game.hasFeature("rules.prices.add")) {
       await use(game, "free_shopping");
-      assert.equal(game.claims["items.prices"], "aaron/f4-cheat-menu", game.ui.text());
+      assert.equal(game.claims["items.prices"], "Duckyrucle/f4-cheat-menu", game.ui.text());
       await use(game, "free_shopping");
     } else {
       assert.equal(game.ui.find({ focusKey: "free_shopping" }).props?.disabled, true);
