@@ -1,0 +1,76 @@
+﻿{
+    "id":  "aaron/f4-cheat-menu",
+    "version":  "1.1.0",
+    "api":  "0.1",
+    "checkedAtUtc":  "2026-12-07T07:59:36.0440880Z",
+    "staticCheck":  {
+                        "exitCode":  0,
+                        "command":  "Longshot.exe mod check \u003csource\u003e --types",
+                        "errors":  0,
+                        "warnings":  0,
+                        "types":  "checked"
+                    },
+    "compiler":  {
+                     "version":  "7.0.0-dev.20260707.2",
+                     "packageIntegrityVerified":  true,
+                     "package":  "@typescript/native-preview-win32-x64"
+                 },
+    "fakeGameTests":  {
+                          "passed":  38,
+                          "skippedReason":  "Two legacy real-game-only tests were intentionally not run.",
+                          "exitCode":  0,
+                          "failed":  0,
+                          "command":  "Longshot.exe mod test \u003csource\u003e",
+                          "skipped":  2
+                      },
+    "realGame":  {
+                     "nativeMovementVerified":  false,
+                     "launchedForThisRelease":  false,
+                     "notes":  "Fake Link has no character controller: setPosition refuses. Tests cover refusal, recovery preservation, storage, history, confirmation and safety guards, not successful native movement. Some native rule sites and rule-inspection helpers are absent; runtime capabilities gate those controls."
+                 },
+    "protectedUserData":  {
+                              "filesCompared":  36,
+                              "filesUnchanged":  36,
+                              "normalSavesSettingsAndItemJournalUnmodified":  true
+                          },
+    "rewindScope":  {
+                        "restoredSessionCheatsMayResumeRefills":  true,
+                        "doesNotRestore":  [
+                                               "ammunition counts",
+                                               "inventory",
+                                               "quest progress",
+                                               "heart capacity",
+                                               "raw game save files"
+                                           ],
+                        "restores":  [
+                                         "position",
+                                         "map/age through SDK routes",
+                                         "health",
+                                         "rupees",
+                                         "unlocked magic",
+                                         "this mod temporary modes"
+                                     ]
+                    },
+    "sha256":  {
+                   ".gitignore":  "b3859697e35177a65f353d20983f4b22088f0aff70baf1ad0b1da556722d78aa",
+                   "CHANGELOG.md":  "2d04b256343f2b2b79efb6fda5c00936c54352d1b0c93aa758b91c254dcc8b48",
+                   "LICENSE":  "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+                   "mod.toml":  "8fa13a3d12268d1d24d24f699e891a48849462b306228e42a6fc699cf521945d",
+                   "README.md":  "a189a8ee7d474bd13732f4358ea3537bd07c36766c07fb8f86334969734cb2f1",
+                   "src/bookmarks.ts":  "c424ea630f47cfa38c63e427090fc66e06364fb83a25f54701db9d7af1017dbd",
+                   "src/catalog.ts":  "eaeb9f1ea11a62c676e2bab80e5be65f1440753b68236658389ca79a83f2a937",
+                   "src/cheats.ts":  "049677035d84f319431e83a1cfe0846ea487e3ffe452fe0bc97e35a1e4e52408",
+                   "src/main.ts":  "c5667eb424ab5832368ea969967ae9d62dff66d484fcac8be7d0865e3199a902",
+                   "src/menu.tsx":  "cc8d790c65f989866cf7c11b61b0868f2aa7ce2ce27ac09729a0a86c5e6d412e",
+                   "src/rewind.ts":  "46cadd3b2fd6167e4821534370ee2ee06d7ebf7c928113189a479d631c09abd3",
+                   "test/bookmarks.test.ts":  "3a9b63e803a794f0795573c0b040962c2e276434978ceee776863614e7039f59",
+                   "test/expanded.test.ts":  "8ecefa3f7c3d9c06b43e2000d1578865473b87c98f7f34780e6180793da80d78",
+                   "test/main.test.ts":  "cdb52240585404e012fa0210db7f25023d8b30621b3f3c6a43c97a4483edbaf8",
+                   "test/movement.test.ts":  "4643ff4a0bc52fec4bd428244ed718446418987d74b8c4dc28aa7100f7087297",
+                   "tsconfig.json":  "37cf34e84f5b6d3df5455bfd8a44d5ff45dd4708f8a8436841dbde4f035aea3f",
+                   "types/longshot.d.ts":  "5ee359d82fb31bb8260e0c3ac90adfbe868dcb15a9df9aff8fb7a9f78e86974c",
+                   "types/longshot-env.d.ts":  "f6d68b352d9b3b6f0a859df4a29ced291814763745a5545af1afa9b5b783abbe",
+                   "types/longshot-testing.d.ts":  "cf5634671c819b8344ed01e85b79021c0ba5fa0951fa718594ea666d975c6631",
+                   "types/mod.schema.json":  "4ce944192d5b8d457f5f96c47bd5898d6156c8c97eda82eb497cba21cf95ddf9"
+               }
+}

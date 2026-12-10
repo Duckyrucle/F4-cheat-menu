@@ -1,0 +1,23 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+id = "aaron/f4-cheat-menu"
+name = "F4 Cheat Menu"
+version = "1.1.0"
+description = "F4 cheat menu with an item catalog, combat and economy rules, searchable travel, undo, rewind and resource checkpoints."
+author = "Aaron"
+license = "GPL-3.0-or-later"
+api = "0.1"
+runtime = "js"
+multiplayer = "host"
+entry = "src/main.ts"
+permissions = ["state.read", "state.write", "items.read", "items.grant", "input.read", "ui.window", "ui.hud", "storage"]
+requires = ["player.state.life", "player.state.maxLife", "player.state.rupees", "player.state.maxRupees", "player.state.position"]
+
+[game]
+builds = ["*"]
+
+[[settings]]
+id = "open"
+type = "keybind"
+label = "Open F4 Cheat Menu"
+help = "Open or close the cheat menu. Resource switches reset when this mod reloads or the game restarts."
+default = "F4"
